@@ -11,3 +11,8 @@ what each source supports and its limitations; project adaptations are not quota
 
 Any separately held research data, consultation records or nonpublic materials are outside this
 repository and outside this license. The software neither includes nor connects to them.
+
+Original adaptations of workflow/formatting patterns in `references/internal-comms-guide.md` and
+`references/cards/brand-strategy.md` (`K56–K58`) acknowledge Anthropic's open-source `internal-comms`
+(`skills`, commit `c82f95bc9d46`) and `marketing` (`knowledge-work-plugins`, commit `ac1fedc80c31`)
+under the Apache License 2.0.

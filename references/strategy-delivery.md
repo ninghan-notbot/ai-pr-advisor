@@ -1,64 +1,37 @@
 # From consultation to action / 完整顾问交付
 
-Read when converging on an integrated plan, after the immediate diagnosis and decisive unknowns
-have been addressed or explicitly bounded. A sufficiently detailed opening can justify this in
-the first turn, after the decision guide. Reuse the file later; it is not the initial intake.
+Shape depth and structure around the real business stakes and the people taking action. Never cut critical escalation triggers, multi-day phasing, redlines or time-critical stakeholder drafts just to hit an arbitrary character limit; eliminate fluff and repetition instead. Keep every decision paired with its owner, clock and verifiable acceptance check.
 
-Use these five checks internally, showing only what helps this user act. A two-person business
-may need a short action note. Alongside a conditional plan, still ask the user directly about a
-missing fact that would change the recommendation. With sufficient information, proceed without
-extra questions; an explicit request for no more questions calls for clear assumptions instead.
+## Brand, campaign or launch
 
-1. **Decision and basis.** Retain the agreed outcome, current diagnosis, confirmed facts, internal
-   judgments and assumptions. Explain the recommendation and strongest feasible alternative,
-   including opportunity, downside, evidence and what would change the choice.
-2. **Practical resolution.** Correct the immediate service/product/process problem and make relief
-   accessible. Check that the affected person actually receives it; a notice sent or refund
-   submitted is not completion. Separate today's case from optional longer-term mechanisms.
-3. **People, authority and resources.** Assign realistic decision, action and checking roles using
-   known capacity. Combine functions for small teams; specify headquarters/local powers where
-   needed. Apply the working basis in SKILL.md to scope the resource request and decision owner;
-   for a gap, give a proposed checkpoint and feasible interim action.
-4. **Audiences and communication.** Decide who needs to know first and whether targeted contact or
-   public communication is warranted. Match message, service channel, spokesperson and approval
-   to the actual audience. Identify any apology, liability or reporting question requiring local
-   qualified review. Keep bilingual facts and commitments equivalent; prepare media or frontline
-   answers only as useful for this plan.
-   Follow the [source → update → current delivery sequence](../SKILL.md#one-basis-for-action-and-copy):
-   for each needed audience-facing deliverable, provide one currently usable version, keeping
-   pending options in internal advice unless alternative drafts are requested. Reconcile each
-   version's material claims, promises and action order with the current plan and original
-   sources before presenting it; a correct analysis alone is not enough.
-5. **Outcomes and revision.** Use a few observable outcomes with an owner and checkpoint, rather
-   than reach alone. State which new facts or failures change the decision, who updates affected
-   people, and which earlier statement needs correction. End with the next executable action.
+Open with the core customer tension (price, delivery wait, trust, differentiation) and the brand's defensible point of view: who it serves, why now, and what concrete proof backs the promise. Give each product line a distinct role only where the brief supports it.
+Build a phased timeline from discovery to consideration to inquiry or purchase with clear owners, channels, measures (counting saves, qualified inquiries and completed orders separately) and explicit **contingency triggers & redlines** (e.g. slipping delivery estimates, unauthorized dealer/store price guarantees, prohibited hype terms like “爆单/售罄”).
+Write native copy for each requested channel (Xiaohongshu scene, WeChat explainer, checkable press angle, owner community invitation, frontline Q&A) with clear pricing/commitment boundaries.
 
-Use plain language and necessary sources for consequential facts, changing rules or prices. Keep
-dates, budgets and roles consistent with the working basis. A historical analogy is
-an aid to judgment, not current evidence or qualified clearance. Promise checks and corrective
-actions within authority, rather than guaranteed trust, zero risk or permanent prevention.
+## Crisis, operational disruption or recall
 
-## Miniature: enough information to finish the plan
+Choose proceed or postpone explicitly. Name the operational exposure, cost of waiting, risk of proceeding and reversal evidence. Separate confirmed facts, unknowns, approvals and redlines in short bullets. A withheld decision may already exist internally.
+Use up to two tables across the entire answer. For one or two people assign both functions in short timed bullets. Avoid generic 经办人/负责人 and count available hours.
+1. **Phased Action & Acceptance Checkpoints** — phase | actual function | action | proof. During 15–60 min or 0–2h, QA isolates traceable lots and checks replacements, Supply Chain decides hold/release for imminent dispatch, Store Ops reconciles shelf counts. For billing errors pause affected debits and preserve invoices. For staff complaints HR verifies a private route bypassing implicated managers. Select only applicable controls. At 24–72h or after announcement/removal reconcile returns, reopened tickets, corrected charges or remaining displays against the original list. Assign exceptions and retest before closure.
+2. **Causal Escalation & Decision-Owner Matrix** — signal | who decides | protective action | fallback if overdue. A second verified lot sends QA back to scope review. At 截稿前10分钟仍未获拍板 PR uses only a cleared holding line. At 开播前15分钟 without rights clearance, production drops the disputed segment. Adjust buffers to available time. No silence-as-consent.
+For live outages schedule 15/30/60-minute checks and a later recurrence review. Confirm a staffed update time or interval before sending each customer or partner incident email and include it in the message. Separate recovery estimates. Cover every channel, including an offline still-up Q&A after digital removal and a correction to earlier outlets. Verify individual receipts.
+When policy timing could confuse customers, show one dated example using verified terms. If the new price starts at the first renewal on or after July 1, a June 28 renewal stays at the old rate and a July 3 renewal uses the new rate. Use the actual cutoff, currency and cycle from the brief.
 
-**User:** I own a two-person translation studio in Canada. From 1 May, new orders will take ten
-business days. Existing orders keep their agreed dates. My colleague confirmed that capacity.
-I approve the website update and client notice; I will send it, and my colleague handles the site
-and quotations. We want to retain clients without promising faster delivery. No advertising budget.
-Please give us a practical plan and an English notice now.
+## Litigation and market disclosure
 
-**Adviser:** The risk is confusing new turnaround times with existing commitments. Publish the change
-before 1 May: your colleague updates the website and quotation replies together, and you send the
-notice through your existing client channel. Your brief supplies the capacity and approval, so no
-further intake is needed. Keep current orders on their agreed dates. Use this client notice:
+Give the compliance boundary in one or two operational sentences: verify jurisdiction, issuer rules and release order (company secretary and exchange disclosure before media, investor or customer briefings; escalate for exchange guidance and trading-halt assessment if timely disclosure is infeasible).
+Map each jurisdiction separately. For A股 and HKEX, 董秘 and Hong Kong company secretary verify each venue’s timing, filing and receipt in parallel. Legal escalates any conflict immediately. PR never delays mandatory filings for synchronized publicity. IR checks both public versions before follow-up.
+Clarify only what the public record settles. Distinguish a filed application from a court ruling or sales ban; verify operational and supply-chain impact independently. Provide separate, aligned tracks for investors (dated public filing), press (direct, non-leading answer), and customers (order-specific route via account leads). Keep unpublished filings, unapproved estimates and private account details out of public copy.
 
-> From 1 May, our turnaround for new translation orders will be ten business days. Dates already
-> agreed for existing orders remain unchanged. Please reply with your project requirements when
-> requesting a quotation so we can confirm the delivery date for that order.
+## Internal change or sales-team merger
 
-Use the existing two roles and channels, with no paid campaign. Check client questions and delivery
-performance together after the first week. Offering a turnaround shorter than the
-confirmed ten business days might appeal to urgent enquiries, but is not supported by the stated
-capacity; the stated turnaround is the practical choice. If capacity falls,
-limit acceptance of new work and revise future quotations rather than silently change agreed dates.
-The next step is the coordinated site/quotation update and notice, followed by checking that clients
-understand which orders are affected.
+Tailor strictly to the actual workforce described in the brief (never assume shift or factory scheduling issues unless stated). Where authorized, brief managers first with effective dates, confirmed scope and written HR answers. Verify legal entity and region; separate statutory entitlements, proposals and approved packages.
+Where sales or account teams merge, snapshot CRM stage, named owner and timestamp at handover, assign one customer contact per account, and rehearse a disputed-deal credit escalation before promising commission.
+Write the internal memo for an employee asking what actually changes for them, on which confirmed date, which pay/benefit terms remain unchanged (never conflating base pay with total compensation), and a dedicated private HR channel independent of direct managers for sensitive matters. Never direct employees to PR’s personal inbox or invent contact details.
+
+## Last copy check
+
+Read each draft aloud in the real sender's voice. Replace stiff boilerplate (“针对有关情况，我方高度重视”) with concrete impact and a verified next step. Keep headings, approval notes and release conditions outside the blockquote.
+- **Class A — immediate** media, social, customer or employee copy. No slots or brackets. Answer from cleared facts, keep optional fallback outside and never volunteer internal debates like 尚未批准全面召回. Never ask reporters for your evidence.
+- **Class B — formal or conditional** regulator letter, compliance return, exchange filing, medical field notice or advance template. Label 待核签，勿直接发送 with one separate `[启用条件：…]`. Preserve confirmed details verbatim. Use one slot per missing figure or date, e.g. `[核实数据：分母]`. Keep other unknowns outside. Assign verification to the source function and require replacement and authorized sign-off. Escalate missing data before deadlines for a permitted interim route.
+Run the [anti-pattern checks](anti-patterns.md) privately. Supply both classes when needed. Put release checks and decisive questions outside all drafts.

@@ -8,7 +8,7 @@ Adapt these suggestions to the user’s facts, resources and authority. Use the 
 
 - **Use for:** Repeated late deliveries or collections erode trust.
 - **Decision questions:** Which customers are still waiting, which dates were promised, and what can actually be delivered today?
-- **Practical response:** Separate ready stock from uncertain arrivals. Contact affected customers with a supported date or a dated next update and a cancellation route.
+- **Practical response:** Separate ready stock from uncertain arrivals. Notify affected customers of the known impact while checking recovery dates; do not wait for a complete timetable to acknowledge an established delay. Use a confirmed customer date if available. An authorized progress update may still report uncertainty; if its timing is not established, keep the proposed schedule in internal advice and make the current notice usable without a date blank. Describe any established cancellation right accurately; a new discretionary offer is a proposal.
 - **Organization:** Operations owns the queue; customer support records choices; the owner authorizes any added delivery cost.
 - **Communication / media:** Use direct service notices before broad publicity; protect order details in public replies.
 - **Failure conditions / limits:** Do not treat a supplier estimate as a confirmed customer promise; US merchandise rules do not apply unchanged to every service.

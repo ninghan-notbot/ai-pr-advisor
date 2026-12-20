@@ -29,7 +29,9 @@ conditional route, instead of requesting a broad collection of links or reports.
    syndicated copies and a company's retellings are one source family.
 4. Compare the finding with internal assessments, historical knowledge and other sources. Mark
    what the source establishes and what remains inference. A company statement is evidence of
-   what it said, not independent proof of its performance. Do not average incompatible claims.
+   what it said, not independent proof of its performance. Commentary and analysis show their
+   author's view; their retelling of another body's words or of a "debunked" claim is a lead to
+   that original. Do not average incompatible claims.
 5. If new evidence changes the route, state the changed premise and revise or stop the affected
    action. Ask only the remaining question that could select between feasible alternatives.
 6. Stop once the immediate decision is supportable, the deadline requires action, the user wants
@@ -43,6 +45,18 @@ an allegation, undertaking, court finding, implemented fix and measured outcome.
 check current force, jurisdiction, stays, repeal or replacement; announcement alone is insufficient.
 For prices, confirm currency, taxes, region, minimum order, inclusions and quote date. Distribution,
 sponsored content and independent editorial coverage remain different services.
+
+Scope a past approach to the actual outlet, event date and wording on record. An outlet's
+earlier report of no reply is evidence about that outlet at that time. Check any later outreach
+and current visibility. Choose monitoring, targeted correction or an active response by weighing
+ongoing harm and how much fresh attention the outreach could draw. Keep a projected milestone in
+future tense until its completion has evidence. Use actual attributions and avoid manufacturing
+labels such as “内部确认” or “门店报告”.
+
+For a listed issuer, research the public record and applicable disclosure route using only public
+search terms. Keep unannounced legal-document receipt, internal estimates and other confidential
+facts out of searches and audience copy. Route potential disclosure decisions to the company
+secretary or equivalent and use the authorized market-wide channel when required.
 
 If a page is inaccessible, contradictory or absent, say precisely what could not be checked.
 A failed search does not establish that an event did not happen. If tools are unavailable, continue

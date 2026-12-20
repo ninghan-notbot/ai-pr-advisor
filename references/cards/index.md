@@ -20,6 +20,11 @@ Use the complete path for file tools, including `cards/` (for example, the servi
 | K26–K30 | [references/cards/media.md](media.md) |
 | K31–K35 | [references/cards/market-cards.md](market-cards.md) |
 | K36–K40 | [references/cards/governance.md](governance.md) |
+| K41–K44 | [references/cards/capital-markets.md](capital-markets.md) |
+| K45–K48 | [references/cards/reputation.md](reputation.md) |
+| K49–K50 | [references/cards/travel.md](travel.md) |
+| K51–K55 | [references/cards/sentiment-response.md](sentiment-response.md) |
+| K56–K58 | [references/cards/brand-strategy.md](brand-strategy.md) |
 
 - [K01 逾期订单 / Late orders](service.md#k01)
 - [K02 退款兑现 / Refund execution](service.md#k02)
@@ -61,10 +66,29 @@ Use the complete path for file tools, including `cards/` (for example, the servi
 - [K38 精简执行 / Lean execution](governance.md#k38)
 - [K39 结果评估 / Outcome measurement](governance.md#k39)
 - [K40 复盘与复发 / Learning without guarantees](governance.md#k40)
+- [K41 上市公司业绩与静默期沟通 / Listed earnings & quiet-period discipline](capital-markets.md#k41)
+- [K42 专利与商业诉讼披露边界 / Patent & commercial litigation disclosure](capital-markets.md#k42)
+- [K43 供应链与重大事件披露分诊 / Supply-chain & material event disclosure triage](capital-markets.md#k43)
+- [K44 市场传言与公平披露防火墙 / Market rumors & selective-disclosure firewall](capital-markets.md#k44)
+- [K45 代言人与艺人风险处置 / Celebrity & endorser misconduct crisis](reputation.md#k45)
+- [K46 高管失言与致歉路线决策 / Executive misstatement & leadership apology triage](reputation.md#k46)
+- [K47 组织调整与裁员舆情预案 / Workforce restructuring & layoff crisis comms](reputation.md#k47)
+- [K48 高风险多视角压力测试 / High-risk stakeholder perspective stress-test](reputation.md#k48)
+- [K49 航空铁路中断与旅客滞留 / Passenger disruption and stranding](travel.md#k49)
+- [K50 酒店安全、隐私与预订争议 / Hospitality safety, privacy and bookings](travel.md#k50)
+- [K51 舆情预警分诊 / Monitoring alert triage](sentiment-response.md#k51)
+- [K52 舆情驱动的策略修正 / Signal-based response and escalation](sentiment-response.md#k52)
+- [K53 深度伪造与拼接音视频溯源分诊 / Synthetic & spliced media triage](sentiment-response.md#k53)
+- [K54 多源矛盾证据核对与口径保护 / Contradictory evidence reconciliation](sentiment-response.md#k54)
+- [K55 异常传播、水军共振与真实客诉剥离 / Astroturf vs genuine grievance separation](sentiment-response.md#k55)
+- [K56 市场格局、竞争留白与品牌定位 / Competitive white space and positioning](brand-strategy.md#k56)
+- [K57 有限预算投放取舍与渠道转化 / Budget-constrained launch and channel ROI allocation](brand-strategy.md#k57)
+- [K58 传播创意策划、借势边界与证据护栏 / Brand creative concepting, trend-jacking and proof guardrails](brand-strategy.md#k58)
 
 ## Additional decision aids
 
 - Current facts or prices: [targeted investigation](../live-investigation.md).
+- Internal memos, 3P updates, postmortems & FAQs: [internal-comms guide](../internal-comms-guide.md).
 - Integrated strategy after consultation: [delivery guide](../strategy-delivery.md).
 - Service, pricing or redress analogies: [P01–P03](../precedents/customer-remedy.md).
 - Claim scope or evolving enforcement: [P04–P06](../precedents/claims-and-updates.md).

@@ -1,34 +1,27 @@
-# Installation / 安装
+# Install SCI Studio 0.9.1
 
-Version: **0.6.4-draft.2**, beta candidate. The complete fixed package and SHA-256 values are listed in [install-manifest.json](install-manifest.json). Do not copy only SKILL.md: relative reference files are part of the Skill.
+[Download desktop-v0.9.1](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.1) and choose the desktop asset for your system. Source archives and Skill ZIPs cannot launch the desktop application. The packaged app requires no Node, Python or Git installation.
 
-## Verified scope as of 2026-11-19
+| System | Desktop asset | Start |
+|---|---|---|
+| Apple silicon Mac | `ai-pr-advisor-desktop-0.9.1-mac-arm64.zip` | Extract and open `SCI Studio.app` |
+| Intel Mac | `ai-pr-advisor-desktop-0.9.1-mac-x64.zip` | Extract and open `SCI Studio.app` |
+| Windows x64 | `ai-pr-advisor-desktop-0.9.1-win-x64.exe` | Run the portable app |
 
-| Entry | Installation evidence | Consultation evidence | Natural-language installation |
-|---|---|---|---|
-| ChatGPT Work, account with Skills | Standard ZIP imported; full file tree visible | One bounded draft.2 scenario broadly usable; no overall advantage claim | Not yet verified |
-| Claude ordinary desktop | Standard ZIP replaced existing skill, draft.2 visible | Fresh natural-language task did not list AI PR Advisor in session skills; unsupported commitments appeared | Not verified; do not recommend as a completed chain |
-| QwenWork web | Standard ZIP imported via Skills, same-name replacement; selected skill used | Three-turn draft.2 check completed; material consistency issues remain | Not verified |
-| Doubao web, New Work Task | Doubao-layout ZIP imported; manual selection | Earlier draft.2 check had substantive policy/fact errors | Not verified; not a recommended reliable entry |
-| Gemini web | Gemini-layout package available | No new draft.2 consultation; earlier failures are not converted into current results | Not verified |
-| WorkBuddy desktop | Official local-skill directory documented; live client setup pending | Not run | Pending live verification |
+## Upgrade and rollback
 
-These rows describe specific entries, not all products offered by those companies. Availability on mobile, free accounts or other workspaces is not established. The Skill itself requires no payment; host access and usage allowances vary. Stop at payment, quota, subscription or permission changes that you did not intend.
+When upgrading from **0.9.0** or **0.8.0-alpha.16**, quit the app and back up both `ai-pr-advisor` and `ai-pr-advisor-sentiment` if present. Keep the advisory and Media Intelligence folders intact and separate. Replace only the application. To roll back, quit 0.9.1, save a fresh copy of both folders and reopen the previous application. Keep the pre-upgrade copies available if the older version cannot read newer records.
 
-## Existing manual import paths (development evidence)
+从 0.9.0 或 0.8.0-alpha.16 升级或回退前，先退出应用，分别备份并完整保留上述两个数据目录，只替换应用程序。请勿合并或清空数据目录。
 
-These **do not meet the one-sentence installation goal**:
+## First consultation
 
-- Claude ordinary desktop: Customize → Skills → Add → Upload skill → standard ZIP. Replace the same-name skill only when that is intended.
-- QwenWork web: 技能·扩展 → 技能 → 添加 → 从电脑上传 → standard ZIP. Confirm version 0.6.4-draft.2. New task → choose ai-pr-advisor.
-- ChatGPT Work: Skills → Add skill → upload standard ZIP; use the installed Skill in a fresh Work task. This is not a claim about ordinary ChatGPT chat or all personal accounts.
-- Doubao: 插件·技能·连接器 → 技能 → 添加 → upload Doubao-layout ZIP; New Work Task → choose skill. Ordinary New Chat is not verified.
-- Gemini: use only its documented custom-skill import with the Gemini-layout ZIP if your account provides it; no current quality recommendation.
+1. Open **Models & Settings**. Enter the provider endpoint, API key and a model available to your account. Review the effective output limit and approve usage. A consumer chat subscription may have separate API billing.
+2. Start a Strategy Center project. The provider receives selected project data. For DeepSeek Flash or GPT-6 Luna, consider **Enable Claim Verifier self-check**. This opt-in sends user turns and the draft to the same provider for 1–2 extra requests under the existing approval. Verify all high-risk drafts manually, especially with DeepSeek V4 Pro.
+3. Media Intelligence Phase 4 monitors accessible public and free sources while the app runs and accepts CSV/JSON imports. Approve model usage separately. Preview and confirm a brief to transfer it to Strategy Center. Commercial social APIs and off-device cloud monitoring are planned for later.
 
-## Agent-readable installation route
+## Standalone Skill
 
-An agent with official local file access can read the fixed manifest, download the complete standard archive, verify its SHA-256 and all listed file hashes, and place the whole `ai-pr-advisor/` directory in the host's persistent skills location. For WorkBuddy the official SkillHub documentation names `~/.workbuddy/skills/`. The installer should report any native approval, collision or unavailable persistence capability, and must not claim that reading a document once is installation.
+Choose the generic, Codex or WorkBuddy layout of `ai-pr-advisor-skill-0.9.1-v10`. Preserve the complete `ai-pr-advisor/` directory, including references and licenses. Follow the [host installation instructions](docs/skill-distribution.md). Desktop features such as the local guard and Media Intelligence require the app.
 
-This route is **not yet a verified friend instruction**. It will be marked verified only after the host itself installs the fixed public files and the Skill is available in a new task.
-
-Official references: [WorkBuddy Skills](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market), [SkillHub installation](https://skillhub.cn/install/skillhub.md). Conversational market installation is separate from installing an unpublished local Skill. This project is not listed in that market.
+See [Benchmark v10 and evaluation limits](README.md#benchmark-v10) or [中文评测说明](README.zh-CN.md#benchmark-v10-内部评测).

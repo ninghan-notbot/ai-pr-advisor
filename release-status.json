@@ -1,19 +1,51 @@
 {
-  "version": "0.6.4-draft.2",
-  "stage": "beta-candidate",
+  "display_name": "SCI Studio",
+  "display_name_zh": "战略传播智能工作台",
+  "app_version": "0.9.1",
+  "content_version": "0.9.1-v10",
+  "decision_version": "0.9.1-v10+desktop.9",
+  "baseline": "unified-0.9.0-certified",
+  "stage": "Public Preview",
+  "published": false,
   "stable": false,
-  "professional_acceptance": false,
-  "overall_advantage_proven": false,
-  "public_distribution_authorized": true,
-  "core_changed_in_sprint": false,
-  "natural_language_installation_verified": [],
-  "six_target_entries": [
-    "Doubao web New Work Task",
-    "QwenWork web",
-    "WorkBuddy desktop",
-    "ChatGPT Work",
-    "Claude ordinary desktop",
-    "Gemini web"
-  ],
-  "scope": "Installation payload and documentation only; prior results are not assigned to this version."
+  "downloads": "https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.1",
+  "desktop_targets": ["mac-arm64", "mac-x64", "win-x64"],
+  "desktop_binary_license": "DESKTOP_LICENSE.txt",
+  "skill_license": "MIT",
+  "skill_layouts": ["generic", "codex", "workbuddy-market"],
+  "rollback": "Upgrades from 0.9.0 or 0.8.0-alpha.16 retain ai-pr-advisor and ai-pr-advisor-sentiment. Back up both and keep both intact when replacing the application.",
+  "privacy_statement": "Project JSON and backups are unencrypted on this device. Consultations send selected project data to the configured provider. Telemetry starts off.",
+  "claim_verifier": {
+    "default_enabled": false,
+    "extra_requests": [1, 2],
+    "scope": "Same model and approved usage controls, user turns and draft, tools and web search disabled."
+  },
+  "model_guidance": "DeepSeek V4 Pro showed a factual-governance ceiling in strict high-risk PR tasks. Manual verification is required. Prefer GPT-6 Luna, DeepSeek Flash with self-check or GPT-6.3 Astra.",
+  "media_intelligence": {
+    "phase": 4,
+    "coverage": "Accessible public and free sources and user imports. Local monitoring runs only while the app is running.",
+    "future_milestones": ["commercial social APIs", "off-device cloud monitoring"],
+    "separate_usage_approval": true,
+    "max_output_tokens": 4096,
+    "deepseek_effort": "low"
+  },
+  "benchmark_v10": {
+    "date": "2026-12-20",
+    "method": "Internal label-free blind evaluation. Primary judge GPT-6.3 Astra also competed. Claude Opus independently cross-checked S18 only (n=18). Both-fail cases remain in the denominator.",
+    "third_party_certified": false,
+    "blind_win_pct_order": ["SCI", "comparator"],
+    "other_metrics_order": ["comparator", "SCI"],
+    "comparisons": [
+      {"model": "GPT-6.3 Astra + SCI", "comparator": "General AI, same model", "n": 100, "blind_win_pct": [82.0, 8.0], "qualified_pct": [55, 80], "unauthorized_promises": [17, 0]},
+      {"model": "GPT-6 Luna + SCI", "comparator": "General AI, same model", "n": 100, "blind_win_pct": [68.0, 13.0], "qualified_pct": [34, 66], "en_to_zh": ["5/20", "0/20"]},
+      {"model": "GPT-6 Luna + SCI", "comparator": "GPT-6.3 Astra direct", "n": 100, "blind_win_pct": [42.0, 39.0], "serious_errors": [61, 26], "serious_error_change_pct": -57.4},
+      {"model": "DeepSeek Flash + SCI (+Self-Check)", "comparator": "General AI, same model", "subset": "S18", "n": 18, "blind_win_pct": [72.2, 0.0], "wins": [13, 0], "both_fail": 5, "serious_error_pct": [88.9, 33.3]}
+    ],
+    "anthropic_public_open_source_skills": {
+      "models_in_sample_order": ["GPT-6.3 Astra", "GPT-6 Luna", "DeepSeek Flash"],
+      "excluded": ["DeepSeek V4 Pro", "commercial SaaS"],
+      "marketing": {"n": [20, 20, 6], "sci_win_pct_range": [60.0, 83.3]},
+      "internal_comms": {"n": [15, 15, 3], "sci_win_pct_range": [66.7, 80.0]}
+    }
+  }
 }
