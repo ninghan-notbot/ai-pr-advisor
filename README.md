@@ -1,10 +1,12 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-# SCI Studio 0.9.1
+# SCI Studio 0.9.2 · Invite Preview
 
-**Strategic Communications Intelligence Studio** helps communications teams turn a brief into a plan, assign responsibilities and draft messages for different audiences. The desktop app combines Strategy Center with Media Intelligence Phase 4 and uses the same 32 professional files as the **0.9.1-v10** Skill.
+**Strategic Communications Intelligence Studio** helps communications teams turn a brief into a plan, assign responsibilities and draft messages for different audiences. The desktop app combines Strategy Center with Media Intelligence Phase 4.
 
-[Downloads for 0.9.1](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.1) · [Install or roll back](INSTALL.md) · [Release status](release-status.json)
+[Download 0.9.2 for macOS or Windows](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.2) · [Install or roll back](INSTALL.md) · [Release status](release-status.json)
+
+Enter your invite code on first launch to start a **60-day trial**. The activation check sends your code, an installation ID and the app version. Optional telemetry has its own consent and starts off. After expiry you can still view and export your local history. Open **License & Invite** in Settings to activate or refresh.
 
 ## From a brief to a reviewed draft
 
@@ -37,6 +39,6 @@ GPT-6.3 Astra was both a competitor and the primary judge. Judges saw unlabeled 
 
 Projects and backups are stored locally as unencrypted JSON. Consultations send guidance, selected project records, attachments and recent conversation to your chosen provider. Its retention terms apply. Keys use OS-protected or session-only storage. Optional telemetry starts off.
 
-Upgrading from **0.9.0** or **0.8.0-alpha.16** keeps `ai-pr-advisor` and `ai-pr-advisor-sentiment` in place. Back up both before upgrading and preserve both during rollback.
+Upgrading from **0.9.1**, **0.9.0** or **0.8.0-alpha.16** keeps `ai-pr-advisor` and `ai-pr-advisor-sentiment` in place. Back up both before upgrading and preserve both during rollback.
 
-The standalone [MIT Skill](LICENSE) comes in generic, Codex and WorkBuddy layouts. Desktop binaries use the [desktop license](DESKTOP_LICENSE.txt). See [third-party notices](THIRD_PARTY_NOTICES.md) and [trademarks](TRADEMARKS.md).
+Desktop binaries use the [desktop license](DESKTOP_LICENSE.txt). See [third-party notices](THIRD_PARTY_NOTICES.md) and [trademarks](TRADEMARKS.md).

@@ -1,18 +1,24 @@
-# Install SCI Studio 0.9.1
+# Install SCI Studio 0.9.2 · Invite Preview
 
-[Download desktop-v0.9.1](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.1) and choose the desktop asset for your system. Source archives and Skill ZIPs cannot launch the desktop application. The packaged app requires no Node, Python or Git installation.
+[Download desktop-v0.9.2](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.2) and choose the desktop asset for your system. Source archives and Skill ZIPs cannot launch the desktop application. The packaged app requires no Node, Python or Git installation.
 
 | System | Desktop asset | Start |
 |---|---|---|
-| Apple silicon Mac | `ai-pr-advisor-desktop-0.9.1-mac-arm64.zip` | Extract and open `SCI Studio.app` |
-| Intel Mac | `ai-pr-advisor-desktop-0.9.1-mac-x64.zip` | Extract and open `SCI Studio.app` |
-| Windows x64 | `ai-pr-advisor-desktop-0.9.1-win-x64.exe` | Run the portable app |
+| Apple silicon Mac | `ai-pr-advisor-desktop-0.9.2-mac-arm64.zip` | Extract and open `SCI Studio.app` |
+| Intel Mac | `ai-pr-advisor-desktop-0.9.2-mac-x64.zip` | Extract and open `SCI Studio.app` |
+| Windows x64 | `ai-pr-advisor-desktop-0.9.2-win-x64.exe` | Run the portable app |
+
+## Activate your invite
+
+Connect to the internet and enter your code. The 60-day trial starts on the first activation date (UTC) and binds to the displayed device ID. Trials need an online check at least every seven days. Permanent licenses need one every 365 days. Keep the code for future checks if OS encryption is unavailable. Choose **Browse history (read-only)** to view and export local records before activation or after expiry. Refresh an extension in **Models & Settings → License & Invite**. Activation is independent of optional telemetry.
+
+首次联网激活后，试用期按 UTC 日期计算，共 60 天。试用授权每 7 天、永久授权每 365 天需联网核验一次。若系统加密不可用，请自行妥善保存邀请码。未激活或到期后，仍可只读查看和导出本地记录。延期后在「模型与设置 → 授权管理」中刷新。激活与可选遥测相互独立。
 
 ## Upgrade and rollback
 
-When upgrading from **0.9.0** or **0.8.0-alpha.16**, quit the app and back up both `ai-pr-advisor` and `ai-pr-advisor-sentiment` if present. Keep the advisory and Media Intelligence folders intact and separate. Replace only the application. To roll back, quit 0.9.1, save a fresh copy of both folders and reopen the previous application. Keep the pre-upgrade copies available if the older version cannot read newer records.
+When upgrading from **0.9.1**, **0.9.0** or **0.8.0-alpha.16**, quit the app and back up both `ai-pr-advisor` and `ai-pr-advisor-sentiment` if present. Keep the advisory and Media Intelligence folders intact and separate. Replace only the application. To roll back, quit 0.9.2, save a fresh copy of both folders and reopen the previous application. Keep the pre-upgrade copies available if the older version cannot read newer records.
 
-从 0.9.0 或 0.8.0-alpha.16 升级或回退前，先退出应用，分别备份并完整保留上述两个数据目录，只替换应用程序。请勿合并或清空数据目录。
+从 0.9.1、0.9.0 或 0.8.0-alpha.16 升级或回退前，先退出应用，分别备份并完整保留上述两个数据目录，只替换应用程序。请勿合并或清空数据目录。
 
 ## First consultation
 

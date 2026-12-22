@@ -1,10 +1,12 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-# SCI Studio 0.9.1 · 战略传播智能工作台
+# SCI Studio 0.9.2 邀请预览版 · 战略传播智能工作台
 
-从一份业务简报出发，团队可以在策略中心梳理事实、分配任务，为不同受众起草文稿，也可以从舆情中心 Phase 4 导入已确认的简报。桌面端与 **0.9.1-v10** Skill 共用 32 份专业内容文件。
+从一份业务简报出发，团队可以在策略中心梳理事实、分配任务，为不同受众起草文稿，也可以从舆情中心 Phase 4 导入已确认的简报。
 
-[下载 0.9.1](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.1) · [安装与回退](INSTALL.md) · [版本状态](release-status.json)
+[下载 macOS 或 Windows 桌面版 0.9.2](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.2) · [安装与回退](INSTALL.md) · [版本状态](release-status.json)
+
+首次输入邀请码并激活后，可体验 **60 天**。激活时仅发送邀请码、设备编号和应用版本。可选遥测单独征求同意，默认关闭。到期后，本地历史记录仍可在只读模式下查看和导出。打开「模型与设置 → 授权管理」即可激活或刷新授权。
 
 ## 从简报到审稿
 
@@ -37,6 +39,6 @@
 
 项目及备份以未加密的 JSON 保存在本机。咨询会将专业指南、选中的项目记录、附件及近期对话发送给所选模型服务商，数据留存适用其条款。密钥由系统加密保存或仅在当前会话使用。可选遥测默认关闭。
 
-从 **0.9.0** 或 **0.8.0-alpha.16** 升级会沿用 `ai-pr-advisor` 和 `ai-pr-advisor-sentiment` 两个目录。升级前备份，回退时完整保留这两个目录。
+从 **0.9.1**、**0.9.0** 或 **0.8.0-alpha.16** 升级会沿用 `ai-pr-advisor` 和 `ai-pr-advisor-sentiment` 两个目录。升级前备份，回退时完整保留这两个目录。
 
-独立 Skill 采用 [MIT 许可](LICENSE)，提供通用、Codex 和 WorkBuddy 三种布局。桌面二进制包适用[桌面许可](DESKTOP_LICENSE.txt)。另见[第三方说明](THIRD_PARTY_NOTICES.md)与[商标说明](TRADEMARKS.md)。
+桌面二进制包适用[桌面许可](DESKTOP_LICENSE.txt)。另见[第三方说明](THIRD_PARTY_NOTICES.md)与[商标说明](TRADEMARKS.md)。
