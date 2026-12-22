@@ -1,10 +1,10 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-# SCI Studio 0.9.2 · Invite Preview
+# SCI Studio 0.9.3 · Invite Preview
 
 **Strategic Communications Intelligence Studio** helps communications teams turn a brief into a plan, assign responsibilities and draft messages for different audiences. The desktop app combines Strategy Center with Media Intelligence Phase 4.
 
-[Download 0.9.2 for macOS or Windows](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.2) · [Install or roll back](INSTALL.md) · [Release status](release-status.json)
+[Download 0.9.3 for macOS or Windows](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.3) · [Install or roll back](INSTALL.md) · [Release status](release-status.json)
 
 Enter your invite code on first launch to start a **60-day trial**. The activation check sends your code, an installation ID and the app version. Optional telemetry has its own consent and starts off. After expiry you can still view and export your local history. Open **License & Invite** in Settings to activate or refresh.
 

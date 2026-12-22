@@ -1,12 +1,12 @@
-# Install SCI Studio 0.9.2 · Invite Preview
+# Install SCI Studio 0.9.3 · Invite Preview
 
-[Download desktop-v0.9.2](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.2) and choose the desktop asset for your system. Source archives and Skill ZIPs cannot launch the desktop application. The packaged app requires no Node, Python or Git installation.
+[Download desktop-v0.9.3](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.3) and choose the desktop asset for your system. Source archives and Skill ZIPs cannot launch the desktop application. The packaged app requires no Node, Python or Git installation.
 
 | System | Desktop asset | Start |
 |---|---|---|
-| Apple silicon Mac | `ai-pr-advisor-desktop-0.9.2-mac-arm64.zip` | Extract and open `SCI Studio.app` |
-| Intel Mac | `ai-pr-advisor-desktop-0.9.2-mac-x64.zip` | Extract and open `SCI Studio.app` |
-| Windows x64 | `ai-pr-advisor-desktop-0.9.2-win-x64.exe` | Run the portable app |
+| Apple silicon Mac | `ai-pr-advisor-desktop-0.9.3-mac-arm64.zip` | Extract and open `SCI Studio.app` |
+| Intel Mac | `ai-pr-advisor-desktop-0.9.3-mac-x64.zip` | Extract and open `SCI Studio.app` |
+| Windows x64 | `ai-pr-advisor-desktop-0.9.3-win-x64.exe` | Run the portable app |
 
 ## Activate your invite
 
@@ -16,7 +16,7 @@ Connect to the internet and enter your code. The 60-day trial starts on the firs
 
 ## Upgrade and rollback
 
-When upgrading from **0.9.1**, **0.9.0** or **0.8.0-alpha.16**, quit the app and back up both `ai-pr-advisor` and `ai-pr-advisor-sentiment` if present. Keep the advisory and Media Intelligence folders intact and separate. Replace only the application. To roll back, quit 0.9.2, save a fresh copy of both folders and reopen the previous application. Keep the pre-upgrade copies available if the older version cannot read newer records.
+When upgrading from **0.9.2**, **0.9.1**, **0.9.0** or **0.8.0-alpha.16**, quit the app and back up both `ai-pr-advisor` and `ai-pr-advisor-sentiment` if present. Keep the advisory and Media Intelligence folders intact and separate. Replace only the application. To roll back, quit 0.9.3, save a fresh copy of both folders and reopen the previous application. Keep the pre-upgrade copies available if the older version cannot read newer records.
 
 从 0.9.1、0.9.0 或 0.8.0-alpha.16 升级或回退前，先退出应用，分别备份并完整保留上述两个数据目录，只替换应用程序。请勿合并或清空数据目录。
 
