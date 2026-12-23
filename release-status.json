@@ -1,7 +1,7 @@
 {
   "display_name": "SCI Studio",
   "display_name_zh": "战略传播智能工作台",
-  "app_version": "0.9.5",
+  "app_version": "0.9.6",
   "content_version": "0.9.1-v10",
   "decision_version": "0.9.1-v10+desktop.10",
   "baseline": "unified-0.9.4-certified",
@@ -13,7 +13,7 @@
   "downloads": "https://notbotlabs.com/downloads/",
   "downloads_zh": "https://notbotlabs.com/zh/downloads/",
   "update_channel": "https://downloads.notbotlabs.com/sci-studio/channels/invite/latest.json",
-  "legacy_github_releases": "https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.5",
+  "legacy_github_releases": "https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.6",
   "distribution": "GitHub Releases remains the R&D backend and legacy upgrade bridge for 0.9.3 and earlier clients.",
   "desktop_targets": [
     "mac-arm64",
@@ -159,5 +159,5 @@
       }
     }
   },
-  "publishedAt": "2026-12-23T10:36:43.697Z"
+  "publishedAt": "2026-12-23T13:12:02.413Z"
 }

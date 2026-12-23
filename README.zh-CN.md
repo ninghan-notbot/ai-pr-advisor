@@ -1,12 +1,12 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-# SCI Studio 0.9.5 邀请预览版 · 战略传播智能工作台
+# SCI Studio 0.9.6 邀请预览版 · 战略传播智能工作台
 
 从一份业务简报出发，团队可以在策略中心梳理事实、分配任务，为不同受众起草文稿，也可以从舆情中心 Phase 4 导入已确认的简报。
 
 [SCI Studio 产品官网](https://notbotlabs.com/zh/products/sci-studio/) · [下载中心](https://notbotlabs.com/zh/downloads/) · [安装与回退](INSTALL.md) · [版本状态](release-status.json)
 
-0.9.5 修复了舆情中心免密钥实时搜索（新增东方财富新闻、华尔街见闻、US Federal Register、GitHub Issues 及 8 个权威中英文 RSS，修复原始命中虚高、双语/市场筛选与 GDELT 退避阻塞），清理了首页宣传示例与遗留开发文字，并延续 NotBot Labs Ed25519 签名更新与断点续传校验。[GitHub Releases](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.5) 继续作为研发后端，并为 0.9.3 及更早版本的客户端提供升级通道。
+0.9.6 在零新增数据服务费用、无需用户另配任何搜索或社媒 API 的前提下，新增 9 个免费公开国内信息源（B站视频检索、36氪、澎湃新闻、微博热搜/抖音热榜/今日头条热榜/百度热搜公开榜单、少数派、爱范儿，合计 **32 个源**，中国大陆默认 **17 个源**），增强社媒分享链接/纯文本/文档与截图导入（遇登录墙优雅降级不伪造内容），新增证据分类筛选与可选「联网模型补充线索」（默认关闭，仅在用户确认后消耗自有模型额度）。专业内容包 `0.9.1-v10` 与 NotBot Labs Ed25519 签名更新保持不变。[GitHub Releases](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.6) 继续作为研发后端，并为 0.9.3 及更早版本的客户端提供升级通道。
 
 首次输入邀请码并激活后，可体验 **60 天**。激活时仅发送邀请码、设备编号和应用版本。可选遥测单独征求同意，默认关闭。到期后，本地历史记录仍可在只读模式下查看和导出。打开「模型与设置 → 授权管理」即可激活或刷新授权。
 

@@ -1,12 +1,12 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-# SCI Studio 0.9.5 · Invite Preview
+# SCI Studio 0.9.6 · Invite Preview
 
 **Strategic Communications Intelligence Studio** helps communications teams turn a brief into a plan, assign responsibilities and draft messages for different audiences. The desktop app combines Strategy Center with Media Intelligence Phase 4.
 
 [SCI Studio at NotBot Labs](https://notbotlabs.com/products/sci-studio/) · [Downloads Center](https://notbotlabs.com/downloads/) · [Install or roll back](INSTALL.md) · [Release status](release-status.json)
 
-In 0.9.5, Media Intelligence adds zero-key live public news & regulatory search (Eastmoney, WallstreetCN, Federal Register, GitHub Issues, and expanded official RSS feeds), fixes `rawHits` counting and bilingual/market filtering, removes homepage demo placeholders, and keeps signed NotBot Labs updates. [GitHub Releases](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.5) remains the R&D backend and upgrade bridge for clients on 0.9.3 and earlier.
+In 0.9.6, Media Intelligence adds 9 zero-key domestic Chinese public sources (Bilibili video search, 36Kr, The Paper, Weibo/Douyin/Toutiao/Baidu public hot boards, sspai, and ifanr — 32 sources total, 17 Mainland China defaults), social share-link & plain-text/document/screenshot import with graceful login-wall fallback, evidence category filters, and opt-in grounded model web-clue search, while preserving Strategy Core `0.9.1-v10` and signed NotBot Labs updates. [GitHub Releases](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.6) remains the R&D backend and upgrade bridge for clients on 0.9.3 and earlier.
 
 Enter your invite code on first launch to start a **60-day trial**. The activation check sends your code, an installation ID and the app version. Optional telemetry has its own consent and starts off. After expiry you can still view and export your local history. Open **License & Invite** in Settings to activate or refresh.
 
