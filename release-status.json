@@ -1,10 +1,10 @@
 {
   "display_name": "SCI Studio",
   "display_name_zh": "战略传播智能工作台",
-  "app_version": "0.9.4",
+  "app_version": "0.9.5",
   "content_version": "0.9.1-v10",
   "decision_version": "0.9.1-v10+desktop.10",
-  "baseline": "unified-0.9.3-certified",
+  "baseline": "unified-0.9.4-certified",
   "stage": "Invite Preview",
   "published": true,
   "stable": false,
@@ -13,7 +13,7 @@
   "downloads": "https://notbotlabs.com/downloads/",
   "downloads_zh": "https://notbotlabs.com/zh/downloads/",
   "update_channel": "https://downloads.notbotlabs.com/sci-studio/channels/invite/latest.json",
-  "legacy_github_releases": "https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.4",
+  "legacy_github_releases": "https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.5",
   "distribution": "GitHub Releases remains the R&D backend and legacy upgrade bridge for 0.9.3 and earlier clients.",
   "desktop_targets": [
     "mac-arm64",
@@ -22,7 +22,7 @@
   ],
   "desktop_binary_license": "DESKTOP_LICENSE.txt",
   "invite_authorization": "A 60-day trial begins on first activation. Local records remain available for read-only viewing and export after expiry. Activation is independent of opt-in telemetry.",
-  "rollback": "Upgrades from 0.9.3, 0.9.2, 0.9.1, 0.9.0 or 0.8.0-alpha.16 retain ai-pr-advisor and ai-pr-advisor-sentiment. Back up both and keep both intact when replacing the application.",
+  "rollback": "Upgrades from 0.9.4, 0.9.3, 0.9.2, 0.9.1, 0.9.0 or 0.8.0-alpha.16 retain ai-pr-advisor and ai-pr-advisor-sentiment. Back up both and keep both intact when replacing the application.",
   "privacy_statement": "Project JSON and backups are unencrypted on this device. Consultations send selected project data to the configured provider. Telemetry starts off.",
   "claim_verifier": {
     "default_enabled": false,
@@ -62,8 +62,8 @@
         "comparator": "General AI, same model",
         "n": 100,
         "blind_win_pct": [
-          82.0,
-          8.0
+          82,
+          8
         ],
         "qualified_pct": [
           55,
@@ -79,8 +79,8 @@
         "comparator": "General AI, same model",
         "n": 100,
         "blind_win_pct": [
-          68.0,
-          13.0
+          68,
+          13
         ],
         "qualified_pct": [
           34,
@@ -96,8 +96,8 @@
         "comparator": "GPT-6.3 Astra direct",
         "n": 100,
         "blind_win_pct": [
-          42.0,
-          39.0
+          42,
+          39
         ],
         "serious_errors": [
           61,
@@ -112,7 +112,7 @@
         "n": 18,
         "blind_win_pct": [
           72.2,
-          0.0
+          0
         ],
         "wins": [
           13,
@@ -142,7 +142,7 @@
           6
         ],
         "sci_win_pct_range": [
-          60.0,
+          60,
           83.3
         ]
       },
@@ -154,9 +154,10 @@
         ],
         "sci_win_pct_range": [
           66.7,
-          80.0
+          80
         ]
       }
     }
-  }
+  },
+  "publishedAt": "2026-12-23T10:36:43.697Z"
 }
