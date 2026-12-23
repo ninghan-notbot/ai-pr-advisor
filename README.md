@@ -1,10 +1,12 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-# SCI Studio 0.9.3 · Invite Preview
+# SCI Studio 0.9.4 · Invite Preview
 
 **Strategic Communications Intelligence Studio** helps communications teams turn a brief into a plan, assign responsibilities and draft messages for different audiences. The desktop app combines Strategy Center with Media Intelligence Phase 4.
 
-[Download 0.9.3 for macOS or Windows](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.3) · [Install or roll back](INSTALL.md) · [Release status](release-status.json)
+[SCI Studio at NotBot Labs](https://notbotlabs.com/products/sci-studio/) · [Downloads Center](https://notbotlabs.com/downloads/) · [Install or roll back](INSTALL.md) · [Release status](release-status.json)
+
+In 0.9.4, choose **Version & updates → Check updates** to check the NotBot Labs invite channel. SCI Studio verifies the Ed25519 signature before reading the manifest and checks the file size and SHA-256 before saving a download. You install the build yourself. [GitHub Releases](https://github.com/ninghan-notbot/ai-pr-advisor/releases/tag/desktop-v0.9.4) remains the R&D backend and upgrade bridge for clients on 0.9.3 and earlier.
 
 Enter your invite code on first launch to start a **60-day trial**. The activation check sends your code, an installation ID and the app version. Optional telemetry has its own consent and starts off. After expiry you can still view and export your local history. Open **License & Invite** in Settings to activate or refresh.
 
@@ -39,6 +41,6 @@ GPT-6.3 Astra was both a competitor and the primary judge. Judges saw unlabeled 
 
 Projects and backups are stored locally as unencrypted JSON. Consultations send guidance, selected project records, attachments and recent conversation to your chosen provider. Its retention terms apply. Keys use OS-protected or session-only storage. Optional telemetry starts off.
 
-Upgrading from **0.9.1**, **0.9.0** or **0.8.0-alpha.16** keeps `ai-pr-advisor` and `ai-pr-advisor-sentiment` in place. Back up both before upgrading and preserve both during rollback.
+Upgrading from **0.9.3**, **0.9.2**, **0.9.1**, **0.9.0** or **0.8.0-alpha.16** keeps `ai-pr-advisor` and `ai-pr-advisor-sentiment` in place. Back up both before upgrading and preserve both during rollback.
 
 Desktop binaries use the [desktop license](DESKTOP_LICENSE.txt). See [third-party notices](THIRD_PARTY_NOTICES.md) and [trademarks](TRADEMARKS.md).
